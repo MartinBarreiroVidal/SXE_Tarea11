@@ -52,6 +52,10 @@ Después de seleccionar los impuestos, pulsaremos en 3. Acciones - Exportar y pe
 
 ### Ejercicio 4: Numeración:
 
+Antes de emitir la primera factura hice un duplicado preventivo de la base de datos llamado odoo_parguela_antes_facturas desde el gestor de bases de datos.
+
+![alt text](<Capturas/Captura desde 2026-12-01 10-06-02.png>)
+
 En  Facturación - Clientes - Facturas - Nuevo. Crearemos las facturas una por una con sus datos y orden, sacando estos datos del apartado "Facturas emitidas" del excel.
 
 ![alt text](<Capturas/Captura desde 2026-11-26 09-55-35.png>)
@@ -119,7 +123,6 @@ Backup realizado "backup_odooparguela_MartínBarreiro.zip" entregado el 1/12/26
 | 30/11/2026 | Al exportar facturas con "Quiero actualizar datos" no aparecían los campos de base imponible ni total. | Odoo esconde los totales porque los calcula solos a partir de las líneas y no se pueden importar a mano. | Exportar los campos editables de cabecera (`name`, `partner_id`, `ref`, `invoice_date`) y verificar los totales en la vista de lista. |
 
 
-
-
+### Declaración de Uso de IA
 
 Usé Gemini para importar al VSCode los archivos .csv, para la localización de algunos menús, incidencias, estructuras de tablas en el readme y para subir el proyecto a GitHub desde VSCode.
