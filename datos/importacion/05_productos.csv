@@ -1,0 +1,13 @@
+id,default_code,name,type,categ_id/id,list_price,standard_price,taxes_id/id,supplier_taxes_id/id,seller_ids/partner_id/id
+parguela_prod_01,HW-001,Portátil ProBook 15,consu,parguela_cat_hw,850.00,620.00,account.1_account_tax_template_s_iva21b,account.1_account_tax_template_p_iva21_bc,parguela_p001
+parguela_prod_02,HW-002,Monitor 27" 4K IPS,consu,parguela_cat_hw,320.00,210.00,account.1_account_tax_template_s_iva21b,account.1_account_tax_template_p_iva21_bc,parguela_p001
+parguela_prod_03,HW-003,Teclado y ratón inalámbrico,consu,parguela_cat_per,45.00,24.00,account.1_account_tax_template_s_iva21b,account.1_account_tax_template_p_iva21_bc,parguela_p001
+parguela_prod_04,HW-004,Router Wi-Fi 6 empresarial,consu,parguela_cat_red,180.00,115.00,account.1_account_tax_template_s_iva21b,account.1_account_tax_template_p_iva21_bc,parguela_p001
+parguela_prod_05,HW-005,Switch gestionable 24 puertos,consu,parguela_cat_red,290.00,185.00,account.1_account_tax_template_s_iva21b,account.1_account_tax_template_p_iva21_bc,parguela_p001
+parguela_prod_06,ED-001,Manual de ciberseguridad para PYMEs,consu,parguela_cat_for,25.00,10.00,account.1_account_tax_template_s_iva4b,account.1_account_tax_template_p_iva4_bc,parguela_p001
+parguela_prod_07,SW-001,Licencia Suite Ofimática (anual),service,parguela_cat_sw,120.00,75.00,account.1_account_tax_template_s_iva21s,account.1_account_tax_template_p_iva21_sc,parguela_p002
+parguela_prod_08,SW-002,Licencia Antivirus Corporativo (anual),service,parguela_cat_sw,55.00,30.00,account.1_account_tax_template_s_iva21s,account.1_account_tax_template_p_iva21_sc,parguela_p002
+parguela_prod_09,SV-001,Hora de soporte técnico,service,parguela_cat_sv,60.00,0.00,account.1_account_tax_template_s_iva21s,account.1_account_tax_template_p_iva21_sc,
+parguela_prod_10,SV-002,Instalación y puesta en marcha de red,service,parguela_cat_sv,450.00,0.00,account.1_account_tax_template_s_iva21s,account.1_account_tax_template_p_iva21_sc,
+parguela_prod_11,SV-003,Mantenimiento mensual integral,service,parguela_cat_sv,220.00,0.00,account.1_account_tax_template_s_iva21s,account.1_account_tax_template_p_iva21_sc,
+parguela_prod_12,KIT-001,Pack Puesto de Trabajo Completo,consu,parguela_cat_hw,1120.00,854.00,account.1_account_tax_template_s_iva21b,account.1_account_tax_template_p_iva21_bc,

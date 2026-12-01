@@ -1,0 +1,14 @@
+id,name,is_company,vat,street,zip,city,state_id/id,country_id,phone,email,website,category_id/id,comment
+parguela_c001,Distribuciones Atlántico S.L.,True,ESB36218774,Rúa do Príncipe 10,36202,Vigo,base.state_es_po,España,986 555 201,admin@atlantico.example,https://atlantico.example,"parguela_tag_01,parguela_tag_02",
+parguela_c002,Talleres Lagoa S.L.,True,ESB36334100,Avda. de Madrid 112,36214,Vigo,base.state_es_po,España,986555202,compras@lagoa.example,,parguela_tag_01,
+parguela_c003,Academia Castelao S.Coop.,True,ESF36407658,"Rúa Urzaiz 54, 2º",36201,Vigo,base.state_es_po,España,+34 986 555 203,secretaria@academiacastelao.example,https://academiacastelao.example,"parguela_tag_01,parguela_tag_03",Cooperativa
+parguela_c004,Clínica Dental Miramar S.L.,True,ESB15288434,Rúa Real 21,15003,A Coruña,base.state_es_c,España,981 555 204,recepcion@miramar.example,,parguela_tag_01,
+parguela_c005,Ferretería O Castro,False,ES35123456H,Rúa Torrecedeira 8,36208,Vigo,base.state_es_po,España,986 555 205,ocastro@correo.example,,"parguela_tag_01,parguela_tag_04",Autónomo (persona física). Comercio minorista: recargo de equivalencia
+parguela_c006,Tecnologias do Minho Lda.,True,PT512345678,Rua de São Bento 77,4900-321,Viana do Castelo,,Portugal,+351 258 555 206,geral@minho.example,https://minho.example,"parguela_tag_01,parguela_tag_05",Cliente de la UE: operación intracomunitaria
+parguela_c007,Hotel Ría de Arousa S.A.,True,ESA36512986,Avda. da Mariña 3,36600,Vilagarcía de Arousa,base.state_es_po,España,986 555 207,direccion@hotelria.example,https://hotelria.example,"parguela_tag_01,parguela_tag_06",
+parguela_c008,Concello de Moaña,True,ESP3602900G,Praza do Concello 1,36950,Moaña,base.state_es_po,España,986 555 208,informatica@moana.example,https://moana.example,"parguela_tag_01,parguela_tag_07",Administración pública
+parguela_p001,Infodistribución Galicia S.A.,True,ESA15612047,"Polígono do Tambre, Vía Pasteur 12",15890,Santiago de Compostela,base.state_es_c,España,981 555 301,pedidos@infodist.example,https://infodist.example,"parguela_tag_08,parguela_tag_09",
+parguela_p002,Licencias Atlántico S.L.,True,ESB36720191,"Rúa Colón 26, 4º",36201,Vigo,base.state_es_po,España,986 555 302,ventas@licatlantico.example,,"parguela_tag_08,parguela_tag_10",
+parguela_p003,Telecomunicaciones Vigo S.L.,True,ESB36803450,Rúa Gran Vía 150,36211,Vigo,base.state_es_po,España,986 555 303,empresas@televigo.example,,"parguela_tag_08,parguela_tag_11",
+parguela_p004,Marta Gómez Fernández,False,ES36987654C,"Rúa Policarpo Sanz 15, 3º",36202,Vigo,base.state_es_po,España,986 555 304,marta@gomezasesoria.example,,"parguela_tag_08,parguela_tag_12",Gestora (profesional autónoma): sus facturas llevan retención de IRPF del 15 %
+parguela_p005,Inmobiliaria Bouzas S.L.,True,ESB36911220,Avda. de Beiramar 60,36208,Vigo,base.state_es_po,España,986 555 305,alquileres@bouzas.example,,"parguela_tag_08,parguela_tag_13",Alquiler del local: retención de IRPF del 19 %

@@ -1,0 +1,13 @@
+Nombre	Precio de venta	Coste	Referencia interna	Categoría de producto	Impuesto de ventas
+Hora de soporte técnico	60.0	0.0	SV-001	Servicios	21% S
+Instalación y puesta en marcha de red	450.0	0.0	SV-002	Servicios	21% S
+Licencia Antivirus Corporativo (anual)	55.0	30.0	SW-002	Software	21% S
+Licencia Suite Ofimática (anual)	120.0	75.0	SW-001	Software	21% S
+Mantenimiento mensual integral	220.0	0.0	SV-003	Servicios	21% S
+Manual de ciberseguridad para PYMEs	25.0	10.0	ED-001	Formación	4% B
+Monitor 27" 4K IPS	320.0	210.0	HW-002	Hardware	21% B
+Pack Puesto de Trabajo Completo	1120.0	854.0	KIT-001	Hardware	21% B
+Portátil ProBook 15	850.0	620.0	HW-001	Hardware	21% B
+Router Wi-Fi 6 empresarial	180.0	115.0	HW-004	Redes	21% B
+Switch gestionable 24 puertos	290.0	185.0	HW-005	Redes	21% B
+Teclado y ratón inalámbrico	45.0	24.0	HW-003	Periféricos	21% B
