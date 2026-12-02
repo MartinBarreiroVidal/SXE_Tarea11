@@ -4,6 +4,20 @@
 
 ![alt text](<Capturas/Captura desde 2026-11-19 10-40-57.png>)
 
+Al instalar el módulo "Facturación" (account) junto con la localización española, quedan instalados estos módulos y dependencias principales:
+
+- Facturación (account)
+- Configuración base (base_setup, base)
+- Incorporación / Onboarding (onboarding)
+- Productos y unidades de medida (product, uom)
+- Contabilidad analítica (analytic)
+- Portal de clientes (portal)
+- Correo y resúmenes (digest, mail)
+- Pagos (payment, account_payment)
+- España - Contabilidad y Plan General Contable (l10n_es)
+
+
+
 ### Ejercicio 2: Configuración:
 
 Configuración ParguelaPlus:
@@ -44,11 +58,11 @@ como de compras:
 
 ![alt text](<Capturas/Captura desde 2026-11-25 14-24-23.png>)
 
-Después de seleccionar los impuestos, pulsaremos en 3. Acciones - Exportar y pegaremos nuestro archivo 05_productos.csv:
+Una vez preparados los datos en `05_productos.csv`, importamos las 14 referencias reales de la hoja *Productos* (ajustando después la unidad en horas para `SV-001` y la composición del pack `KIT-001`):
+![alt text](<Capturas/Captura de pantalla 2026-12-02 205325.png>)
 
-![alt text](<Capturas/Captura desde 2026-11-25 14-27-32.png>)
-![alt text](<Capturas/Captura desde 2026-11-25 14-30-50.png>)
-
+Comprobamos en la ficha de `HW-001` que se han cargado bien su precio (`899,00 €`), su coste (`640,00 €`), sus impuestos y su proveedor:
+![alt text](<Capturas/Captura de pantalla 2026-12-02 205652.png>)
 
 ### Ejercicio 4: Numeración:
 
@@ -56,42 +70,44 @@ Antes de emitir la primera factura hice un duplicado preventivo de la base de da
 
 ![alt text](<Capturas/Captura desde 2026-12-01 10-06-02.png>)
 
-En  Facturación - Clientes - Facturas - Nuevo. Crearemos las facturas una por una con sus datos y orden, sacando estos datos del apartado "Facturas emitidas" del excel.
+Creamos y confirmamos las facturas de octubre de la hoja *Facturas emitidas*. En el caso de `F2026-0103` (Ferretería O Castro), Odoo aplica automáticamente el IVA del 21 % junto con el recargo de equivalencia del 5,2 %:
+![alt text](<Capturas/Captura de pantalla 2026-12-02 211435.png>)
 
-![alt text](<Capturas/Captura desde 2026-11-26 09-55-35.png>)
+Una vez confirmadas las 6 facturas de octubre (`F2026-0101` a `F2026-0106`), comprobamos en la vista lista que coinciden todos los clientes, fechas e importes (base total `9.140,00 €` y total con impuestos `10.537,50 €`):
+![alt text](<Capturas/Captura de pantalla 2026-12-02 213225.png>)
 
 ### Ejercicio 5: Facturas
 
-Lista de facturas emitidas con los números seguidos:
-![alt text](<Capturas/Captura desde 2026-11-26 09-55-35.png>)
+Lista de facturas emitidas confirmadas con los números seguidos (`F2026-0101` a `F2026-0106`, base total `9.140,00 €` y total `10.537,50 €`):
+![alt text](<Capturas/Captura de pantalla 2026-12-02 220514.png>)
 
-Imprimimos la factura F2026-0101:
-![alt text](<Capturas/Captura desde 2026-11-26 10-47-39.png>)
+Recargo de equivalencia del 5,2 % aplicado en la factura `F2026-0103` ("Ferretería O Castro", total `875,58 €`):
+![alt text](<Capturas/Captura de pantalla 2026-12-02 220300.png>)
 
-Rango de equivalencia de la factura F2026-0102 (Ferretería O Castro):
-![alt text](<Capturas/Captura desde 2026-11-26 10-52-15.png>)
+Factura intracomunitaria `F2026-0104` ("Tecnologias do Minho Lda.", total `2.154,00 €`) con IVA al 0 %:
+![alt text](<Capturas/Captura de pantalla 2026-12-02 220347.png>)
 
-Factura F2026-0103 con el IVA 0% intracomunitario y total 1.750,00 €:
-![alt text](<Capturas/Captura desde 2026-11-26 10-55-13.png>)
+Lista de las 5 facturas recibidas confirmadas con sus referencias (`Base: 6.421,00 €` y `Total: 7.489,51 €`):
+![alt text](<Capturas/Captura de pantalla 2026-12-02 220028.png>)
 
-Facturas recibidas con las referencias:
-![alt text](<Capturas/Captura desde 2026-11-26 11-03-02.png>)
+Factura recibida `ALQ-2026-10` (*Inmobiliaria Bouzas S.L.*, total `918,00 €`) con IVA del 21 % y retención de IRPF del 19 % en negativo:
+![alt text](<Capturas/Captura de pantalla 2026-12-02 215335.png>)
 
-Facturas a retención de IRPF en negativo:
-![alt text](<Capturas/Captura desde 2026-11-26 11-06-13.png>)
 
 ### Ejercicio 6: Exportación y Verificación
 
-#### Verificación de registros exportados (Origen vs. Odoo)
+Exportamos desde Odoo los listados de clientes, proveedores, personas de contacto, productos, facturas emitidas y facturas recibidas, y comprobamos los registros y totales reales frente a las hojas de `datos_parguelaplus.xlsx`:
 
-| Modelo | Filas en la hoja | Registros en Odoo | Diferencia y causa |
-| :--- | :---: | :---: | :--- |
-| **Clientes** | 8 | 8 | Coincide.   Todas las empresas y autónomos clientes se importaron y exportaron correctamente.  |
-| **Proveedores** | 5 | 5 | Coincide.    Los 4 proveedores empresa y la autónoma (Marta Gómez Fernández) están registrados. |
-| **Personas de contacto** | 12 | 12 | Coincide.     Las 12 personas físicas están  vinculadas a sus empresas. |
-| **Productos** | 12 | 12 | Coincide.    Los 12 artículos del catálogo. |
-| **Facturas emitidas** | 6 | 6 | Coincide.  Numeradas  desde "F2026-0101" a "F2026-0106", sumando 10.575,00 € de base imponible y **12.340,72 €** de total factura. |
-| **Facturas recibidas** | 5 | 5 | Coincide.     Registradas con sus 5 referencias de proveedor|
+| Entidad | Registros en Excel | Registros en Odoo | Importe base real | Total con impuestos | ¿Coincide con la hoja? |
+| :--- | :---: | :---: | :---: | :---: | :---: |
+| Clientes | 8 | 8 | — | — | Sí |
+| Proveedores | 5 | 5 | — | — | Sí |
+| Personas de contacto | 12 | 12 | — | — | Sí |
+| Productos y servicios | 14 | 14 | — | — | Sí |
+| Facturas emitidas (octubre 2026) | 6 | 6 | 9.140,00 € | 10.537,50 € | Sí (clientes, líneas y bases) |
+| Facturas recibidas (octubre 2026) | 5 | 5 | 6.421,00 € | 7.489,51 € | Sí |
+
+Todos los registros, productos, precios, clientes, proveedores y bases imponibles (`9.140,00 €` en facturas emitidas y `6.421,00 €` en recibidas) coinciden exactamente con los datos de `datos_parguelaplus.xlsx`.
 
 #### Comprobación de Contactos y  Minimización de Datos del RGPD
 
